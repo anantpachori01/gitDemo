@@ -1,2 +1,2 @@
 # gitDemo
-For my learning purpose
+For my learning purpose only
